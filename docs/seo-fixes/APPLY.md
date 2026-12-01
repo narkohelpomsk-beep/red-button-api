@@ -1,5 +1,13 @@
 # Готовые правки SEO для narkohelpomsk.ru
 
+**Статус на проде (1 декабря 2026):** съём показал откат сентябрьских правок (снова `MedicalClinic`, кабинет 2ГИС `…12038`, старые geo, SearchAction, 200 на `/programmy-narko/` и `/programmy-alkogol/`). Восстановлено в живой теме Impulse через редактор темы:
+
+- `library/seo-technical.php` — NGO + LocalBusiness, честный description без «медикаментозного лечения», sameAs Яндекс `…/impuls/199394486863/` + sprav + Google `cid=15314458287710222197` + публичный 2ГИС `…12039`, geo 54.9827326, 73.3928691, FAQPage на главной и `/czeny-…/`, SearchAction снят (robots по-прежнему `Disallow: /?s=`).
+- `library/seo-cannibalization.php` — снова HTTP 301 `/programmy-narko/` → `/reabilitaciya-narkozavisimyh/`, `/programmy-alkogol/` → `/reabilitaciya-alkozavisimyh/`, `/prise/` → цены.
+- WP Rocket сброшен. Эталон файлов: `theme-library-seo-technical.php`, `theme-library-seo-cannibalization.php`.
+
+**Яндекс Карты:** рубрика карточки «управляющая компания» из кабинета **не менялась** — нет логина Яндекса.
+
 **Статус на проде (2 сентября 2026):** к on-page 01.09 добавлен разбор конкурента Osnova Life и коммерческие блоки (цена / срок / что входит / лицензия партнёра / оглавление / FAQ семей) в `library/seo-technical.php` и лендинг-шелл. Title/H1 частых запросов и schema NGO/LocalBusiness / sameAs / 301 **не откатывались**. Сравнение: [`docs/seo-osnova-life-vs-impuls-2026-09.md`](../seo-osnova-life-vs-impuls-2026-09.md). WP Rocket сброшен.
 
 **Статус на проде (1 сентября 2026):** on-page дожат в живой теме Impulse (`library/seo-technical.php`, `library/seo-meta.php`, главная, контакты, лендинги). Снаружи: NGO/LocalBusiness, FAQPage на главной + нарко/алкоголь/цены, ключ в начале title, уникальные H1, цена/Омск/24/7 в description, перелинковка с главной и хаба родственников, NAP на `/contacts/` (Яндекс+Google+2ГИС), 301 дублей, один GTM `GTM-PBHDQPHM`. `sameAs` — 2ГИС, Яндекс `…/impuls/199394486863/`, Google `https://www.google.com/maps?cid=15314458287710222197`; geo 54.9827326, 73.3928691. Карту Плюса не ставили. Учётные данные WP в репозиторий не записывались.
@@ -8,7 +16,7 @@
 
 Проверено по HTML сайта 1 сентября 2026. После правок в теме: очистить кэш WP Rocket.
 
-Сниппет `functions-seo-fixes.php` дублирует часть логики темы; на проде логика стоит в `library/seo-technical.php`, второй сниппет ставить не нужно.
+Сниппет `functions-seo-fixes.php` дублирует часть логики темы; на проде логика стоит в `library/seo-technical.php`, второй сниппет ставить не нужно. После отката 01.12.2026 эталон снова заливать из `theme-library-seo-technical.php` и `theme-library-seo-cannibalization.php` через «Внешний вид → Редактор темы».
 
 ---
 
