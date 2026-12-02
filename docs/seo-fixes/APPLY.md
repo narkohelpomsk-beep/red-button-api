@@ -1,5 +1,7 @@
 # Готовые правки SEO для narkohelpomsk.ru
 
+**Статус на проде (2 декабря 2026):** счётчик 2ГИС на главной обновлён **82 → 89**, рейтинг **5.0**. Карточка [2gis.ru/omsk/firm/70000001033512039](https://2gis.ru/omsk/firm/70000001033512039): 5.0, 89 оценок (85 текстовых отзывов). Число жило не в ACF, а в теме Impulse: устаревший снимок `library/2gis-reviews-data.json` (22.09.2026, 82) перекрывал живую подтяжку. На проде: JSON-meta 85/89 + `library/2gis-reviews.php` сначала читает публичную карточку 2ГИС, JSON — запас. WP Rocket очищен. Эталон: `theme-library-2gis-reviews.php`.
+
 **Статус на проде (1 декабря 2026):** съём показал откат сентябрьских правок (снова `MedicalClinic`, кабинет 2ГИС `…12038`, старые geo, SearchAction, 200 на `/programmy-narko/` и `/programmy-alkogol/`). Восстановлено в живой теме Impulse через редактор темы:
 
 - `library/seo-technical.php` — NGO + LocalBusiness, честный description без «медикаментозного лечения», sameAs Яндекс `…/impuls/199394486863/` + sprav + Google `cid=15314458287710222197` + публичный 2ГИС `…12039`, geo 54.9827326, 73.3928691, FAQPage на главной и `/czeny-…/`, SearchAction снят (robots по-прежнему `Disallow: /?s=`).
